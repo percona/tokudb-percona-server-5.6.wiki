@@ -1,6 +1,6 @@
 # Version
-* Percona-Server-5.6.23-72.0
-* tokudb-7.5.6-rc4
+* Percona-Server-5.6.23-72.1
+* tokudb-7.5.6
 
 # mysql-test debug mork
 * FAIL=7
