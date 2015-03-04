@@ -1,0 +1,10 @@
+```
+git clone -b 5.6 git@github.com:percona/percona-server percona-server-5.6
+git clone git@github.com:tokutek/tokudb-engine
+git clone git@github.com:tokutek/ft-index
+mkdir percona-server-5.6-build
+mkdir percona-server-5.6-install
+cd percona-server-5.6-build
+cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=$HOME/percona-server-5.6-install -DTOKUDB_VERSION=7.5.6 -DBUILD_TESTING=OFF ../percona-server-5.6
+make install
+```
