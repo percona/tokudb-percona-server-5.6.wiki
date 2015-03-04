@@ -6,6 +6,8 @@
 
 [Build Percona Server binary tarballs from Tokutek github repo's](https://github.com/Tokutek/tokudb-percona-server-5.6/wiki/Build-binary-tarballs-from-github)
 
+[Build a debug environment](https://github.com/Tokutek/tokudb-percona-server-5.6/wiki/Build-a-debug-environment)
+
 [Run mysqld with the jemalloc library](https://github.com/Tokutek/tokudb-percona-server-5.6/wiki/Run-mysqld-with-jemalloc)
 
 [Install Percona Server and TokuDB binary tarballs](https://github.com/Tokutek/tokudb-percona-server-5.6/wiki/Install-binary-tarballs)
