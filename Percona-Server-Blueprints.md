@@ -1,5 +1,5 @@
 ## Percona Server Blueprints
-[Percona uses launchpad for source control](https://launchpad.net/percona-server).  Since percona tracks feature requests using blueprints on launchpad, we created a sequence of blueprints that describe changes to the MySQL code to support TokuDB.
+[Percona uses launchpad for source control](https://launchpad.net/percona-server).  Since Percona tracks feature requests using blueprints on launchpad, we created a sequence of blueprints that describe changes to the Percona code to support TokuDB.
 
 ## [Blueprint Summary](https://blueprints.launchpad.net/percona-server/+spec/tokudb-server-support) and other patches
 
