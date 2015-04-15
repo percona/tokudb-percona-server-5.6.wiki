@@ -1,4 +1,4 @@
-The Percona Server build script inputs the Percona Server source from the percona-server-5.6 repo, and inputs the TokuDB source from the tokudb-engine, the ft-index, and the tokudb-percona-server-5.6 repos.  It stitches these repos together and runs the build-binary.sh to build the binary tarballs.
+The Percona Server build script inputs the Percona Server source from the [percona-server](https://github.com/percona/percona-server) github repo, and inputs the TokuDB source from the [tokudb-engine](https://github.com/Tokutek/tokudb-engine) github repo, the [tokudb-percona-server-5.6](https://github.com/Tokutek/tokudb-percona-server-5.6) github repo, and the [ft-index](https://github.com/Tokutek/ft-index) github repo.  It stitches these repos together and runs Percona's build-binary.sh to build the binary tarballs.
 
 The build script outputs two tarballs: one tarball with the Percona Server binaries, and a second tarball with the TokuDB binaries. 
 
