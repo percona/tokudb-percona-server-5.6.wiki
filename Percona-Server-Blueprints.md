@@ -1,9 +1,7 @@
 ## Percona Server Blueprints
 [Percona uses launchpad for source control](https://launchpad.net/percona-server).  Since percona tracks feature requests using blueprints on launchpad, we created a sequence of blueprints that describe changes to the MySQL code to support TokuDB.
 
-## Completed blueprints and other patches
-
-[Blueprint Summary](https://blueprints.launchpad.net/percona-server/+spec/tokudb-server-support)
+## [Blueprint Summary](https://blueprints.launchpad.net/percona-server/+spec/tokudb-server-support) and other patches
 
 [Multiple XA Storage Engines](https://blueprints.launchpad.net/percona-server/+spec/multiple-xa-storage-engines)
 
@@ -27,9 +25,7 @@ Define DB_TYPE_TOKUDB because dynamic plugins in MySQL have too many bugs.
 
 [Read free replication for TokuDB](https://blueprints.launchpad.net/percona-server/+spec/rfr-tokudb)
 
-## In progress blueprints
-
-[Blueprints in progress](https://blueprints.launchpad.net/percona-server?searchtext=tokudb)
+## [Blueprints in progress](https://blueprints.launchpad.net/percona-server?searchtext=tokudb)
 
 [Auto increment any key part](https://blueprints.launchpad.net/percona-server/+spec/tokudb-auto-increment) 
 
