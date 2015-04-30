@@ -27,9 +27,9 @@
 
 # Fractal tree tests lex6
 * ctest -j8
-  * PASS except drd/helgrind tests
+  * running
 * ctest -j8 -D ExperimentalMemCheck
-  * PASS directory lock test
+  * running
 * stress tests
   * PASS 4033 tests
 
