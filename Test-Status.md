@@ -20,6 +20,11 @@
 # sql-bench release mork
 * PASS=54 sql-bench Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
 
+# TPCH load and check release mork
+* PASS tpch1G_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com 1000000000
+* PASS tpch10G_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com 1000000000
+* PASS tpch30G_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com 1000000000
+
 ***
 # Version
 * Percona-Server-5.6.23-72.1
