@@ -25,6 +25,14 @@
 * PASS tpch10G_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com 1000000000
 * PASS tpch30G_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com 1000000000
 
+# Fractal tree tests lex6
+* ctest -j8
+  * PASS except drd/helgrind tests
+* ctest -j8 -D ExperimentalMemCheck
+  * PASS directory lock test
+* stress tests
+  * PASS 4033 tests
+
 ***
 # Version
 * Percona-Server-5.6.23-72.1
