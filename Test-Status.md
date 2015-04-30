@@ -15,8 +15,7 @@
 * stress tests
   * PASS 4033 tests
 
-
-# mysql-test debug mork
+# mysql-test debug sebastian
 * FAIL=7 
 * funcs.out:Completed: Failed 1/309 tests, 99.68% were successful.
 * funcs.out:Failing test(s): engines/funcs.ai_reset_by_truncate
@@ -30,6 +29,9 @@
 * tokudb.bugs.out:Failing test(s): tokudb.bugs.1872 tokudb.bugs.dict_leak_3518 tokudb.bugs.db768
 * tokudb.out:Completed: Failed 1/233 tests, 99.57% were successful.
 * tokudb.out:Failing test(s): tokudb.cluster_key_part
+
+# mysql-test debug valgrind lex6
+* running
 
 # sql-bench release mork
 * PASS=54 sql-bench Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
