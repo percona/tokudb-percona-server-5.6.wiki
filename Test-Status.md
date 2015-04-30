@@ -29,6 +29,7 @@
 * PASS atc ontime Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
 
 # Fractal tree tests lex6
+* cmake -D CMAKE_BUILD_TYPE=Debug
 * ctest -j8
   * running
 * ctest -j8 -D ExperimentalMemCheck
