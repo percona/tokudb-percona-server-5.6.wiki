@@ -2,6 +2,21 @@
 * Percona-Server-5.6.24-72.2-t1
 * tokudb-7.5.7-rc3
 
+# mysql-test debug mork
+* FAIL=7 
+* funcs.out:Completed: Failed 1/309 tests, 99.68% were successful.
+* funcs.out:Failing test(s): engines/funcs.ai_reset_by_truncate
+* iuds.out:Completed: All 13 tests were successful.
+* parts.out:Completed: Failed 2/35 tests, 94.29% were successful.
+* parts.out:Failing test(s): parts.partition_mgm_lc1_tokudb parts.partition_mgm_lc0_tokudb
+* rpl.out:Completed: All 59 tests were successful.
+* tokudb.add_index.out:Completed: All 29 tests were successful.
+* tokudb.alter_table.out:Completed: All 66 tests were successful.
+* tokudb.bugs.out:Completed: Failed 3/107 tests, 97.20% were successful.
+* tokudb.bugs.out:Failing test(s): tokudb.bugs.1872 tokudb.bugs.dict_leak_3518 tokudb.bugs.db768
+* tokudb.out:Completed: Failed 1/233 tests, 99.57% were successful.
+* tokudb.out:Failing test(s): tokudb.cluster_key_part
+
 # sql-bench release mork
 * PASS=54 sql-bench Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
 
