@@ -1,4 +1,12 @@
 # Version
+* Percona-Server-5.6.24-72.2-t1
+* tokudb-7.5.7-rc3
+
+# sql-bench release mork
+* PASS=54 sql-bench Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
+
+***
+# Version
 * Percona-Server-5.6.23-72.1
 * tokudb-7.5.6
 
@@ -33,7 +41,7 @@
 * tokudb.out:Failing test(s): tokudb.cluster_key_part
 
 # mysql-test debug valgrind sebastian
-* FAIl=2
+* FAIL=2
 * funcs.valgrind.out:valgrind_report                          w0 [ pass ]       
 * funcs.valgrind.out:Completed: Failed 1/281 tests, 99.64% were successful.
 * iuds.valgrind.out:valgrind_report                          w0 [ pass ]       
