@@ -1,25 +1,26 @@
-# Fractal tree unit tests
+## Fractal tree unit tests
+* [Run fractal tree unit tests](https://github.com/Tokutek/ft-index/wiki/Fractal-tree-unit-tests)
 * Duration: 20 minutes on a 16 core machine
+* Duration with valgrind: 4 hours on a 16 core machine
 
-# Fractal tree unit tests with valgrind
-* Duration: 4 hours on a 16 core machine
+## Fractal tree code coverage
 
-# Fractal tree stress tests
+## Fractal tree stress tests
 * [Run fractal tree stress tests](https://github.com/Tokutek/ft-index/wiki/Fractal-tree-stress-tests)
 * Duration: currently unlimited
 
-# TokuDB mysql tests
+## TokuDB mysql tests
 
-# TokuDB mysql tests with valgrind
+## TokuDB mysql tests with valgrind
 
-# sql-bench
+## sql-bench
 * [[Run sql bench tests with TokuDB|Run-SQL-bench-tests-with-TokuDB]]
 * Duration: about 2.5 hours
 
-# Various TPCH table loads with table verification
+## Various TPCH table loads with table verification
 
-# iibench inserts + queries with table verification
+## iibench inserts + queries with table verification
 
-# Benchmarks
+## Benchmarks
 
-# Backup
+## Backup
