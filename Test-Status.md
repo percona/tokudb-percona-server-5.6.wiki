@@ -2,7 +2,8 @@
 * Percona-Server-5.6.24-72.2-t1
 * tokudb-7.5.7-rc3
 
-# Fractal tree tests lex6
+# Fractal tree tests
+* lex6
 * cmake Debug; ctest -j16
   *         2204 - ydb/helgrind_helgrind2.tdb (Failed)
   *         2205 - ydb/helgrind_helgrind3.tdb (Failed)
@@ -14,7 +15,8 @@
 * stress tests
   * PASS 4033 tests
 
-# mysql-test debug sebastian
+# mysql-test debug
+* sebastian
 * FAIL=7 
 * funcs.out:Completed: Failed 1/309 tests, 99.68% were successful.
 * funcs.out:Failing test(s): engines/funcs.ai_reset_by_truncate
@@ -29,21 +31,22 @@
 * tokudb.out:Completed: Failed 1/233 tests, 99.57% were successful.
 * tokudb.out:Failing test(s): tokudb.cluster_key_part
 
-# mysql-test debug valgrind lex6
-* running
+# mysql-test debug valgrind
+* sebastian
+* Running
 
-# sql-bench release mork
+# sql-bench release
 * PASS=54 sql-bench Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
 
-# TPCH load and check release mork
+# TPCH load and check release
 * PASS tpch1G_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com 1000000000
 * PASS tpch10G_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com 1000000000
 * PASS tpch30G_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com 1000000000
 
-# ATC release mork
+# ATC release
 * PASS atc ontime Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
 
-# iibench inserts + queries + check table release mork
+# iibench inserts + queries + check table release
 * Running
 
 # Benchmarks
