@@ -4,7 +4,7 @@
 * Duration with valgrind: 4 hours on a 16 core machine
 
 ## Fractal tree code coverage
-* How to run fractal tree test coverage?
+Could run fractal tree tests with code coverage on.  We do not do this except for the ft-index master branch, but it should be done for the TokuDB and TokuMX release branches.
 
 ## Fractal tree stress tests
 * [Run fractal tree stress tests](https://github.com/Tokutek/ft-index/wiki/Fractal-tree-stress-tests)
