@@ -35,6 +35,6 @@ This test loads a TPC-H database with a given scale factor into TokuDB and verif
 
 ## Hot Backup Unit Tests
 * [Run the hot backup unit tests](https://github.com/Tokutek/tokudb-engine/wiki/Hot-backup-unit-tests)
-* Duration:
+* Duration: 8 hours on an 8 core machine
 
 ## Hot Backup
