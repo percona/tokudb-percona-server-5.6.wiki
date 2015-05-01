@@ -32,6 +32,7 @@ This test loads a TPC-H database with a given scale factor into TokuDB and verif
 
 ## iibench inserts + queries with table verification
 The iibench test writes rows to a table with an auto increment primary key and 3 secondary keys with concurrent queries to the table.  When 1B rows are written, the fractal trees for the table are verified with 'check table'.
+* [Run iibench script](https://github.com/Tokutek/tokudb-build-test/blob/master/run.iibench.bash)
 * Duration: 24 hours on a big machine
 
 ## Benchmarks
