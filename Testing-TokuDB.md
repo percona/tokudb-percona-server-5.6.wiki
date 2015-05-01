@@ -4,6 +4,7 @@
 * Duration with valgrind: 4 hours on a 16 core machine
 
 ## Fractal tree code coverage
+* How to run fractal tree test coverage?
 
 ## Fractal tree stress tests
 * [Run fractal tree stress tests](https://github.com/Tokutek/ft-index/wiki/Fractal-tree-stress-tests)
@@ -30,13 +31,27 @@ This test loads a TPC-H database with a given scale factor into TokuDB and verif
 * Duration 30G: 2 hours
 
 ## iibench inserts + queries with table verification
-* [](https://github.com/Tokutek/tokudb-engine/wiki/TPC-H-load-and-check-test)
 * Duration: 24 hours on a big machine
 
 ## Benchmarks
+* What are the benchmarks?
+* How are the benchmark results analyzed?
+* Where are the test scripts?
 
 ## Hot Backup Unit Tests
 * [Run the hot backup unit tests](https://github.com/Tokutek/tokudb-engine/wiki/Hot-backup-unit-tests)
 * Duration: 8 hours on an 8 core machine
 
 ## Hot Backup
+* Where are the tests scripts?
+* What is the test duration?
+
+## Read free replication
+* [Testing read free replication](https://github.com/Tokutek/tokudb-engine/wiki/Testing-Read-Free-Replication)
+* No scripts available
+* Duration unknown
+
+## Upgrade tests
+* What tests are run?
+* Where are the test scripts?
+* What is the test duration?
