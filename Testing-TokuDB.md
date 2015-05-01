@@ -9,9 +9,10 @@
 * [Run fractal tree stress tests](https://github.com/Tokutek/ft-index/wiki/Fractal-tree-stress-tests)
 * Duration: currently unlimited
 
-## TokuDB mysql tests
-
-## TokuDB mysql tests with valgrind
+## TokuDB MySQL tests
+* [Run TokuDB MySQL tests|Run-MySQL-tests-with-TokuDB]]
+* Duration: 3 hours on an 8 core machine
+* Duration with valgrind: 
 
 ## sql-bench
 * [[Run sql bench tests with TokuDB|Run-SQL-bench-tests-with-TokuDB]]
