@@ -11,7 +11,7 @@
 
 ## TokuDB storage engine unit tests
 * [Run the TokuDB storage engine unit tests](https://github.com/Tokutek/tokudb-engine/wiki/TokuDB-storage-engine-tests)
-* Duration: 
+* Duration: 8 hours
 
 ## TokuDB MySQL tests
 * [[Run TokuDB MySQL tests|Run-MySQL-tests-with-TokuDB]]
