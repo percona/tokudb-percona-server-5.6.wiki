@@ -11,7 +11,7 @@
   *         2211 - ydb/drd_tiny_test_stress0.tdb (Failed)
   *         2213 - ydb/drd_mid_test_stress0.tdb (Failed)
 * cmake Release; ctest -j16 -D ExperimentalMemCheck
-  * running
+  * 	3007 - ydb/directory_lock.tdb (Failed)
 * stress tests
   * PASS 4033 tests
 
