@@ -10,7 +10,7 @@
 * Duration: currently unlimited
 
 ## TokuDB MySQL tests
-* [Run TokuDB MySQL tests|Run-MySQL-tests-with-TokuDB]]
+* [[Run TokuDB MySQL tests|Run-MySQL-tests-with-TokuDB]]
 * Duration: 3 hours on an 8 core machine
 * Duration with valgrind: 
 
