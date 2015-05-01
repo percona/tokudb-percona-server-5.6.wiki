@@ -18,7 +18,9 @@
 * [[Run sql bench tests with TokuDB|Run-SQL-bench-tests-with-TokuDB]]
 * Duration: about 2.5 hours
 
-## Various TPCH table loads with table verification
+## Various TPCH table loads with data and table verification
+* [Load various TPCH databases with data and table verification](https://github.com/Tokutek/tokudb-build-test/blob/master/run.tpch.bash)
+* Duration: 
 
 ## iibench inserts + queries with table verification
 
