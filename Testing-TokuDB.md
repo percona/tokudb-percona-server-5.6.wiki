@@ -31,12 +31,14 @@ This test loads a TPC-H database with a given scale factor into TokuDB and verif
 * Duration 30G: 2 hours
 
 ## iibench inserts + queries with table verification
+The iibench test writes rows to a table with an auto increment primary key and 3 secondary keys with concurrent queries to the table.  When 1B rows are written, the fractal trees for the table are verified with 'check table'.
 * Duration: 24 hours on a big machine
 
 ## Benchmarks
 * What are the benchmarks?
 * How are the benchmark results analyzed?
 * Where are the test scripts?
+* What is the test duration?
 
 ## Hot Backup Unit Tests
 * [Run the hot backup unit tests](https://github.com/Tokutek/tokudb-engine/wiki/Hot-backup-unit-tests)
