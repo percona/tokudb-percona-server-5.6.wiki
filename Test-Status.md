@@ -33,7 +33,20 @@
 
 # mysql-test debug valgrind
 * sebastian
-* Running
+* FAIL=9
+* funcs.valgrind.out:Completed: Failed 1/281 tests, 99.64% were successful.
+* funcs.valgrind.out:Failing test(s): engines/funcs.ai_reset_by_truncate
+* iuds.valgrind.out:Completed: All 12 tests were successful.
+* parts.valgrind.out:Completed: Failed 2/25 tests, 92.00% were successful.
+* parts.valgrind.out:Failing test(s): parts.partition_mgm_lc1_tokudb parts.partition_mgm_lc0_tokudb
+* rpl.valgrind.out:Completed: All 55 tests were successful.
+* tokudb.add_index.valgrind.out:Completed: All 30 tests were successful.
+* tokudb.alter_table.valgrind.out:Completed: Failed 1/67 tests, 98.51% were successful.
+* tokudb.alter_table.valgrind.out:Failing test(s): valgrind_report
+* tokudb.bugs.valgrind.out:Completed: Failed 4/102 tests, 96.08% were successful.
+* tokudb.bugs.valgrind.out:Failing test(s): tokudb.bugs.db768 tokudb.bugs.dict_leak_3518 tokudb.bugs.1872 valgrind_report
+* tokudb.valgrind.out:Completed: Failed 1/219 tests, 99.54% were successful.
+* tokudb.valgrind.out:Failing test(s): tokudb.cluster_key_part
 
 # sql-bench release
 * PASS=54 sql-bench Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
