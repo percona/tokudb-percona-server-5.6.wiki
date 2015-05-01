@@ -23,9 +23,9 @@ Could run fractal tree tests with code coverage on.  We do not do this except fo
 * [[Run sql bench tests with TokuDB|Run-SQL-bench-tests-with-TokuDB]]
 * Duration: about 2.5 hours
 
-## Various TPCH table loads with data and table verification
+## Various TPC-H table loads with data and table verification
 This test loads a TPC-H database with a given scale factor into TokuDB and verifies that the data is correct by comparing with a good copy of the data.  The test also verifies that fractal trees by running 'check table' on the various TokuDB tables.
-* [Load various TPCH databases with data and table verification](https://github.com/Tokutek/tokudb-engine/wiki/TPC-H-load-and-check-test)
+* [Load various TPC-H databases with data and table verification](https://github.com/Tokutek/tokudb-engine/wiki/TPC-H-load-and-check-test)
 * Duration 1G: 5 minutes
 * Duration 10G: 39 minutes
 * Duration 30G: 2 hours
