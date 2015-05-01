@@ -1,9 +1,10 @@
-[Install Percona Server with TokuDB](https://github.com/Tokutek/percona-server-5.6/wiki/Install-binary-tarballs)
+We run sql bench tests with TokuDB to expose TokuDB to a wide variety of SQL statements.  We do NOT use sql bench tests with TokuDB to measure performance or to compare performance with any other storage engines.
 
+[[Install Percona Server with TokuDB|Install-binary-tarballs]]
 
-[Run mysqld with jemalloc](https://github.com/Tokutek/percona-server-5.6/wiki/Run-mysqld-with-jemalloc)
+[[Run mysqld with jemalloc|Run-mysqld-with-jemalloc]]
 
-[Install the TokuDB plugins](https://github.com/Tokutek/percona-server-5.6/wiki/Install-the-TokuDB-plugins)
+[[Install the TokuDB plugins|Install-the-TokuDB-plugins]]
 
 Run SQL bench tests using [run.sql.bench.bash](https://github.com/Tokutek/tokudb-percona-server-5.6/blob/master/run.sql.bench.bash)
 ```
