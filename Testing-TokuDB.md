@@ -9,6 +9,8 @@
 # TokuDB mysql tests with valgrind
 
 # sql-bench
+* [[Run sql bench tests with TokuDB|Run-SQL-bench-tests-with-TokuDB]]
+* Duration: about 2.5 hours
 
 # Various TPCH table loads with table verification
 
