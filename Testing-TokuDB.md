@@ -29,4 +29,8 @@ This test loads a TPC-H database with a given scale factor into TokuDB and verif
 
 ## Benchmarks
 
-## Backup
+## Hot Backup Unit Tests
+* [Run the hot backup unit tests](https://github.com/Tokutek/tokudb-engine/wiki/Hot-backup-unit-tests)
+* Duration:
+
+## Hot Backup
