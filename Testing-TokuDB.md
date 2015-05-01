@@ -1,8 +1,12 @@
 # Fractal tree unit tests
+* Duration: 20 minutes on a 16 core machine
 
 # Fractal tree unit tests with valgrind
+* Duration: 4 hours on a 16 core machine
 
 # Fractal tree stress tests
+* [Run fractal tree stress tests](https://github.com/Tokutek/ft-index/wiki/Fractal-tree-stress-tests)
+* Duration: currently unlimited
 
 # TokuDB mysql tests
 
