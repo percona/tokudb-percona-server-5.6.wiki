@@ -3,14 +3,13 @@
 * tokudb-7.5.7-rc3
 
 # Fractal tree tests lex6
-* cmake -D CMAKE_BUILD_TYPE=Debug
-* ctest -j16
+* cmake Debug; ctest -j16
   *         2204 - ydb/helgrind_helgrind2.tdb (Failed)
   *         2205 - ydb/helgrind_helgrind3.tdb (Failed)
   *         2207 - ydb/helgrind_test_groupcommit_count.tdb (Failed)
   *         2211 - ydb/drd_tiny_test_stress0.tdb (Failed)
   *         2213 - ydb/drd_mid_test_stress0.tdb (Failed)
-* ctest -j16 -D ExperimentalMemCheck
+* cmake Release; ctest -j16 -D ExperimentalMemCheck
   * running
 * stress tests
   * PASS 4033 tests
