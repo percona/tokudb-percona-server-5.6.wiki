@@ -4,7 +4,7 @@
 * Duration with valgrind: 4 hours on a 16 core machine
 
 ## Fractal tree code coverage
-Could run fractal tree tests with code coverage on.  We do not do this except for the ft-index master branch, but it should be done for the TokuDB and TokuMX release branches.
+The fractal tree unit tests with code coverage ON should be run on the TokuDB and TokuMX release branches.  This is NOT currently done.
 
 ## Fractal tree stress tests
 * [Run fractal tree stress tests](https://github.com/Tokutek/ft-index/wiki/Fractal-tree-stress-tests)
@@ -29,6 +29,7 @@ This test loads a TPC-H database with a given scale factor into TokuDB and verif
 * Duration 1G: 5 minutes
 * Duration 10G: 39 minutes
 * Duration 30G: 2 hours
+* Duration 10G: unknown
 
 ## iibench inserts + queries with table verification
 The iibench test writes rows to a table with an auto increment primary key and 3 secondary keys with concurrent queries to the table.  When 1B rows are written, the fractal trees for the table are verified with 'check table'.
