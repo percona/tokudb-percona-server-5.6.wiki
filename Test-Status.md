@@ -59,11 +59,12 @@
 # ATC release
 * PASS atc ontime Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com
 
-# iibench inserts + queries + check table release
-* Running
+# iibench inserts + check table release
+* PASS iibench 1000000000 iibench_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com mork.tokutek.com
+* PASS iibench insert_only 1000000000 iibench_tokudb Percona-Server-5.6.24-rel72.2-tokudb-7.5.7-rc3-Linux.x86_64 mork.tokutek.com mork.tokutek.com
 
 # Benchmarks
-* Running
+* PASS
 
 # Backup
 * TODO
