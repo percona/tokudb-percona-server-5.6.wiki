@@ -2,4 +2,4 @@ The Percona Server build script inputs the Percona Server source from the [perco
 
 The build script outputs two tarballs: one tarball with the Percona Server binaries, and a second tarball with the TokuDB binaries. 
 
-See [make.percona.server.with.tokudb.bash Percona-Server-5.6.23-72.1 tokudb-7.5.7-rc3 release](https://github.com/Tokutek/tokudb-percona-server-5.6/blob/master/make.percona.server.with.tokudb.bash)
+See [make.percona.server.with.tokudb.bash Percona-Server-5.6.24-72.2 tokudb-7.5.7 release](https://github.com/Tokutek/tokudb-percona-server-5.6/blob/master/make.percona.server.with.tokudb.bash)
