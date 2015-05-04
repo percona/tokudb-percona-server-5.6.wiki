@@ -29,7 +29,7 @@ This test loads a TPC-H database with a given scale factor into TokuDB and verif
 * Duration 1G: 5 minutes
 * Duration 10G: 39 minutes
 * Duration 30G: 2 hours
-* Duration 10G: unknown
+* Duration 100G: unknown
 
 ## iibench inserts + queries with table verification
 The iibench test writes rows to a table with an auto increment primary key and 3 secondary keys with concurrent queries to the table.  When 1B rows are written, the fractal trees for the table are verified with 'check table'.
