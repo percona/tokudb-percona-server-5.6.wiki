@@ -1,4 +1,4 @@
-[Percona Server Blueprints](https://github.com/Tokutek/tokudb-percona-server-5.6/wiki/Percona-Server-Blueprints)
+[[Percona Server Blueprints|Percona-Server-Blueprints]]
 
 [Download Percona Server 5.6 and TokuDB](http://www.percona.com/downloads/Percona-Server-5.6/)
 
