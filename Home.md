@@ -20,4 +20,6 @@
 
 [[Test Status|Test-Status]]
 
+[[Test Matrix||Testing-TokuDB]]
+
 [[Debug RQG test failures|How-to-create-cmdXXX-files-and-mysqld-startup-scripts-following-a-SERVER_CRASHED-trial]]
