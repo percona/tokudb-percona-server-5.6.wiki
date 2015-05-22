@@ -48,7 +48,7 @@ The iibench test writes rows to a table with an auto increment primary key and 3
 
 ## Hot Backup Unit Tests
 * [Run the hot backup unit tests](https://github.com/Tokutek/tokudb-engine/wiki/Hot-backup-unit-tests)
-* Duration: 400 seconds
+* Duration: 49 seconds
 * Duration with valgrind: 17 seconds
 
 ## Hot Backup
