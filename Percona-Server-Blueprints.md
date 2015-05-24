@@ -19,7 +19,7 @@
 
 Run MySQL tests on TokuDB.
 
-Define DB_TYPE_TOKUDB because dynamic plugins in MySQL have too many bugs.
+[Define DB_TYPE_TOKUDB because dynamic plugins in MySQL have too many bugs.](https://github.com/Tokutek/tokudb-engine/wiki/Patch-to-define-DB_TYPE_TOKUDB)
 
 [Hot optimize table](https://blueprints.launchpad.net/percona-server/+spec/allow-writes-during-table-optimization) implemented as alter table recreate table in the TokuDB storage engine.
 
