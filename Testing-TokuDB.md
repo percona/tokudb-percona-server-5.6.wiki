@@ -10,10 +10,6 @@ The fractal tree unit tests with code coverage ON should be run on the TokuDB an
 * [Run fractal tree stress tests](https://github.com/Tokutek/ft-index/wiki/Fractal-tree-stress-tests)
 * Duration: currently unlimited
 
-## TokuDB storage engine unit tests
-* [Run the TokuDB storage engine unit tests](https://github.com/Tokutek/tokudb-engine/wiki/TokuDB-storage-engine-tests)
-* Duration: 8 hours
-
 ## TokuDB MySQL tests
 * [[Run TokuDB MySQL tests|Run-MySQL-tests-with-TokuDB]]
 * Duration: 3 hours on an 8 core machine
@@ -22,6 +18,10 @@ The fractal tree unit tests with code coverage ON should be run on the TokuDB an
 ## sql-bench
 * [[Run sql bench tests with TokuDB|Run-SQL-bench-tests-with-TokuDB]]
 * Duration: about 2.5 hours
+
+## TokuDB storage engine unit tests
+* [Run the TokuDB storage engine unit tests](https://github.com/Tokutek/tokudb-engine/wiki/TokuDB-storage-engine-tests)
+* Duration: 8 hours
 
 ## Various TPC-H table loads with data and table verification
 This test loads a TPC-H database with a given scale factor into TokuDB and verifies that the data is correct by comparing with a good copy of the data.  The test also verifies that fractal trees by running 'check table' on the various TokuDB tables.
