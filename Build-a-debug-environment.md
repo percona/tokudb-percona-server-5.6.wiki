@@ -1,5 +1,6 @@
 ```
 git clone -b 5.6 git@github.com:percona/percona-server percona-server-5.6
+#git clone -b 5.6 https://github.com/percona/percona-server percona-server-5.6   # Alternative way of download
 git clone git@github.com:tokutek/tokudb-engine
 ln -s ../../tokudb-engine/storage/tokudb percona-server-5.6/storage
 git clone git@github.com:tokutek/ft-index
