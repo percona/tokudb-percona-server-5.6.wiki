@@ -6,7 +6,11 @@ or
 ```
 mysqld_safe --plugin-load=tokudb=ha_tokudb.so
 ```
-
+or add to my.cnf
+```
+[mysqld]
+plugin-load=tokudb=ha_tokudb.so
+```
 ## Install the other TokuDB plugins
 ```
 mysql> install plugin tokudb_trx soname 'ha_tokudb.so';
