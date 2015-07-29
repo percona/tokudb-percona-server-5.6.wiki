@@ -2,15 +2,15 @@
 ```
 git clone -b 5.6 git@github.com:percona/percona-server percona-server
 git clone git@github.com:percona/tokudb-engine tokudb-engine
-git clone git@github.com:percona/PerconaFT ft-index
+git clone git@github.com:percona/PerconaFT PerconaFT
 ```
 ###Alternative way of download using https instead
 ```
 git clone -b 5.6 https://github.com/percona/percona-server percona-server  
 git clone https://github.com/percona/tokudb-engine tokudb-engine
-git clone https://github.com/percona/perconaFT ft-index
+git clone https://github.com/percona/perconaFT PerconaFT
 ```
-###Set up symlinks so that tokudb-engine appears as a server storage engine and PerconaFT/ft-index appears as a part of tokudb-engine
+###Set up symlinks so that tokudb-engine appears as a server storage engine and PerconaFT appears as a part of tokudb-engine
 ```
 ln -s ../../tokudb-engine/storage/tokudb percona-server/storage
 ln -s ../../../ft-index tokudb-engine/storage/tokudb
