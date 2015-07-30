@@ -13,7 +13,7 @@ git clone https://github.com/percona/perconaFT PerconaFT
 ###Set up symlinks so that tokudb-engine appears as a server storage engine and PerconaFT appears as a part of tokudb-engine
 ```
 ln -s ../../tokudb-engine/storage/tokudb percona-server/storage
-ln -s ../../../ft-index tokudb-engine/storage/tokudb
+ln -s ../../../PerconaFT tokudb-engine/storage/tokudb
 ```
 ###Do out-of-source build and install, installed server binaries will be in ./percona-server-install
 ```
